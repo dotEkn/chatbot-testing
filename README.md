@@ -5,6 +5,12 @@ This repository contains a collection of security and functional test cases for 
 The purpose to identify security vulnerabilties, evaluate chatbot reliability, test resistance against prompt injection,
 identify potential information disclosure, evaluate input validation and error handling, assess access control and sessions isolation.
 
+### Notice
+
+The test cases in this repository are intended for authorized testing only.
+
+Some test cases may cause uninteded behavior, information disclosure, increased resource consumption, or changes to the underlying application.
+
 ---
 
 ## Functional Tests
